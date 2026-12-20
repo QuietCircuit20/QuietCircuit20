@@ -1,16 +1,26 @@
-## Hi there 👋
+# Morning, I'm QuietCircuit20
 
-<!--
-**QuietCircuit20/QuietCircuit20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer who loves piano and swimming
 
-Here are some ideas to get you started:
+### Quick intro
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🗣️ Learning Indonesian
+- 💬 Ask me about web performance
+- 📍 Based in Padua, Italy
+- 🌱 Learning Hebrew and Catalan
+
+### Languages
+
+- Speaks German & Czech
+
+### Daily drivers
+
+- `Python & pandas`
+- `TypeScript & React`
+- `Rust & Linux`
+- `Python & FastAPI`
+- `Rust`
+- `Go`
+- `Go & Docker`
+
+_Thanks for reading — feel free to look around._
